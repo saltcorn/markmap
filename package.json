@@ -1,0 +1,13 @@
+{
+  "name": "@saltcorn/markmap",
+  "version": "0.1.0",
+  "description": "Mark map field-view for Saltcorn",
+  "main": "index.js",
+  "dependencies": {
+    "@saltcorn/markup": "^0.8.0",
+    "@saltcorn/data": "^0.8.0"
+  },
+  "author": "RUTAYISIRE MANZI Gerard Valentin",
+  "license": "MIT",
+  "repository": "github:saltcorn/markmap"
+}
